@@ -615,6 +615,43 @@ class AgentMemory:
 
 </details>
 
+<details>
+<summary><b>🔧 Hindsight — State-of-the-Art Long-Term Memory for AI Agents</b></summary>
+
+[Hindsight](https://hindsight.vectorize.io) by [Vectorize](https://github.com/vectorize-io/hindsight) is an open-source (MIT-licensed) biomimetic memory system for AI agents. It provides production-ready long-term memory with four parallel retrieval strategies (semantic, BM25, graph, temporal), automatic fact/entity/relationship extraction, and mental model consolidation — all deployable locally or self-hosted.
+
+- **GitHub**: [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
+- **Docs & Integrations**: [hindsight.vectorize.io/integrations](https://hindsight.vectorize.io/integrations)
+- **Supports**: LangChain, LlamaIndex, CrewAI, Pydantic AI, Vercel AI SDK, MCP Server, Claude Code, and more
+
+#### **Quick Start:**
+```bash
+# Install with embedded server + DB (fully self-hosted)
+pip install hindsight-all
+```
+
+#### **Basic Usage:**
+```python
+from hindsight import Hindsight
+
+client = Hindsight()
+
+# Store a memory
+client.retain(
+    memory_bank="my-agent",
+    content="The user prefers concise responses and dislikes jargon.",
+    document_id="conv-001"
+)
+
+# Retrieve relevant memories
+memories = client.recall(
+    memory_bank="my-agent",
+    query="What communication style does the user prefer?"
+)
+```
+
+</details>
+
 ### **Multi-Agent Systems**
 
 <details>
