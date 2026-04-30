@@ -3542,3 +3542,4 @@ Ready to build the future with intelligent agents? **Start your journey today!**
 
 🚀 **Powered and maintained by** [Dharmin Joshi / DevKay](https://github.com/DharminJoshi)  
 💬 **Join the community on Discord:** [Invite Link](https://discord.com/invite/TsChJGSwk6)
+- [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor-frontend) - AI monitoring dashboard for AI agents and LLMs. [Demo](https://flik2002.github.io/openclaw-monitor-frontend)
