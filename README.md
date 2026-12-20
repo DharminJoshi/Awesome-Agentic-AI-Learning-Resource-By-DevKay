@@ -111,6 +111,7 @@
 - **[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu/)** by Russell & Norvig - Agent theory
 - **[Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html)** by Sutton & Barto - Decision making
 - **[Multi-Agent Systems](https://www.cambridge.org/core/books/multiagent-systems/6F2F5E8D9B1B9B9F5A5A5A5A5A5A5A5A)** by Gerhard Weiss - Multi-agent coordination
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
