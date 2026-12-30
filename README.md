@@ -781,6 +781,8 @@ agent.log_feedback(user_feedback)
 4. **User Satisfaction**: Human feedback scores
 5. **Safety**: Harmful content detection, bias metrics
 
+[Worked n8n example: compare step-level token counts across two mission passes](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json). The fixture uses recorded inputs, so learners can reproduce the comparison without provider credentials.
+
 #### **Evaluation Implementation:**
 ```python
 import json
